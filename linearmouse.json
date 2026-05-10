@@ -1,0 +1,49 @@
+{
+  "schemes": [
+    {
+      "buttons": {
+        "mappings": [
+          {
+            "command": false,
+            "button": 2,
+            "action": "missionControl",
+            "option": false,
+            "shift": false,
+            "control": false
+          }
+        ]
+      },
+      "if": {
+        "device": {
+          "category": "mouse",
+          "productName": "2.4G Receiver",
+          "productID": "0xfa61",
+          "vendorID": "0x25a7"
+        }
+      }
+    },
+    {
+      "buttons": {
+        "mappings": [
+          {
+            "button": 2,
+            "command": false,
+            "option": false,
+            "control": false,
+            "shift": false,
+            "action": "missionControl"
+          }
+        ]
+      },
+      "if": {
+        "device": {
+          "productName": "BT5.0 Mouse",
+          "productID": "0x3412",
+          "category": "mouse",
+          "vendorID": "0xe"
+        }
+      }
+    }
+  ],
+  "$schema": "https://schema.linearmouse.app/0.9.5"
+}
